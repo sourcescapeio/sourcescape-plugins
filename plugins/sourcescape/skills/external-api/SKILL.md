@@ -19,7 +19,7 @@ These services have named subcommands. See linked docs for full details.
 |---------|----------|------|
 | `gemini` | `search` | [docs/gemini.md](docs/gemini.md) |
 | `grafana` | `query`, `dashboards`, `folders`, `alerts` | [docs/grafana.md](docs/grafana.md) |
-| `axiom` | `query` | [docs/axiom.md](docs/axiom.md) |
+| `axiom` | `query`, `datasets` | [docs/axiom.md](docs/axiom.md) |
 | `sentry` | `issue`, `event`, `tags`, `list` | [docs/sentry.md](docs/sentry.md) |
 | `vercel` | `deploy`, `deployments`, `projects` | [docs/vercel.md](docs/vercel.md) |
 | `mabang` | `order`, `orders-by-status`, `raw` | [docs/mabang.md](docs/mabang.md) |

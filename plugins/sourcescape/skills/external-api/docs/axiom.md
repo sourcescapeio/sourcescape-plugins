@@ -5,7 +5,19 @@ Run APL queries against Axiom datasets via the [Axiom REST API](https://axiom.co
 **Required env vars:** `AXIOM_API_TOKEN`
 **Optional:** `AXIOM_ORG_ID` — only needed when using a Personal Access Token (PAT) instead of an API token. When set, it is sent as the `x-axiom-org-id` header.
 
-> Scope is intentionally limited to querying for now. The API token must have the `CanQuery` permission.
+> The API token must have the `CanQuery` permission to query, and dataset-management/read permission to list datasets.
+
+---
+
+## Listing Datasets
+
+Underlying call: `GET https://api.axiom.co/v1/datasets`
+
+```bash
+stc-ext axiom datasets
+```
+
+Takes no arguments. Prints the raw Axiom JSON array of datasets (each with `id`, `name`, `description`, `kind`, etc.) to stdout.
 
 ---
 
