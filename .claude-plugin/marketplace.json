@@ -1,0 +1,14 @@
+{
+  "name": "sourcescape",
+  "description": "Skills for calling external service APIs through one uniform CLI.",
+  "owner": {
+    "name": "Jieren Chen"
+  },
+  "plugins": [
+    {
+      "name": "external-api",
+      "source": "./plugins/external-api",
+      "description": "Call external service APIs (Gemini, Grafana, Axiom, Sentry, Vercel, Mabang, Zendesk, Brandfetch, Etsy, GitHub, GitLab, Atlassian, Cloudflare, DigitalOcean) through one uniform CLI."
+    }
+  ]
+}
