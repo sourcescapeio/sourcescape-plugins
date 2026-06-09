@@ -1,0 +1,8 @@
+{
+  "name": "sourcescape",
+  "description": "Sourcescape skills for Claude Code. Includes external-api (call external service APIs via the stc-ext CLI). Requires the @sourcescape/external npm package for the runtime binary.",
+  "version": "0.1.0",
+  "author": {
+    "name": "Jieren Chen"
+  }
+}

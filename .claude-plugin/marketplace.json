@@ -6,9 +6,9 @@
   },
   "plugins": [
     {
-      "name": "external-api",
-      "source": "./plugins/external-api",
-      "description": "Call external service APIs (Gemini, Grafana, Axiom, Sentry, Vercel, Mabang, Zendesk, Brandfetch, Etsy, GitHub, GitLab, Atlassian, Cloudflare, DigitalOcean) through one uniform CLI."
+      "name": "sourcescape",
+      "source": "./plugins/sourcescape",
+      "description": "Sourcescape skills. Includes external-api: call external service APIs (Gemini, Grafana, Axiom, Sentry, Vercel, Mabang, Zendesk, Brandfetch, Etsy, GitHub, GitLab, Atlassian, Cloudflare, DigitalOcean) through one uniform CLI."
     }
   ]
 }
